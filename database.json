@@ -1,0 +1,37 @@
+{
+  "isPanelOpen": true,
+  "scripts": [],
+  "apps": [
+    {
+      "nama": "[ 1 ]",
+      "harga": 45000,
+      "deskripsi": "DigitalOcean Bill Vcc Lite 10 Drop",
+      "accounts": []
+    },
+    {
+      "nama": "[ 2 ]",
+      "harga": 50000,
+      "deskripsi": "DigitalOcean Bill Vcc Basic 10 Drop",
+      "accounts": []
+    },
+    {
+      "nama": "[ 3 ]",
+      "harga": 100000,
+      "deskripsi": "DigitalOcean Bill Vcc Plus 10 Drop",
+      "accounts": []
+    },
+    {
+      "nama": "[ 4 ]",
+      "harga": 120000,
+      "deskripsi": "DigitalOcean Bill G-Pay 10 Drop",
+      "accounts": []
+    },
+    {
+      "nama": "[ 5 ]",
+      "harga": 180000,
+      "deskripsi": "DigitalOcean Bill PayPal 10 Drop",
+      "accounts": []
+    }
+  ],
+  "paymentMethod": "atlantic"
+}
